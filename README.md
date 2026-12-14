@@ -1,12 +1,15 @@
-# Afluê — Plataforma de Oportunidades
 
-\<p align="center">
-&#x20; \*\*Conectando pessoas a oportunidades gratuitas e acessíveis no Distrito Federal.\*\*
-\</p>
+<h1 align="center">Afluê — Plataforma de Oportunidades</h1>
+
+<p align="center">
+  <strong>Conectando pessoas a oportunidades gratuitas e acessíveis no Distrito Federal.</strong>
+</p>
+
+---
 
 ## Sobre o projeto
 
-O Afluê é uma proposta de plataforma digital desenvolvida com o objetivo de centralizar informações sobre eventos, cursos, atividades culturais, esportivas, projetos sociais e atendimentos gratuitos ou de baixo custo no Distrito Federal.
+O **Afluê** é uma proposta de plataforma digital desenvolvida com o objetivo de centralizar informações sobre eventos, cursos, atividades culturais, esportivas, projetos sociais e atendimentos gratuitos ou de baixo custo no Distrito Federal.
 
 O projeto surgiu a partir da identificação de uma dificuldade enfrentada por muitas pessoas: encontrar oportunidades gratuitas ou acessíveis em suas regiões. Ao mesmo tempo, instituições e organizações encontram dificuldades para divulgar seus projetos e alcançar o público que necessita desses serviços.
 
@@ -24,11 +27,11 @@ O Afluê propõe uma plataforma que reúne essas oportunidades em um só lugar, 
 
 A proposta considera recursos como:
 
-- Busca e filtros por categorias.
-- Localização de oportunidades por região.
-- Divulgação de eventos, cursos e projetos.
-- Informações sobre datas, horários e locais.
-- Informações sobre gratuidade e acessibilidade.
+- Busca e filtros por categorias;
+- Localização de oportunidades por região;
+- Divulgação de eventos, cursos e projetos;
+- Informações sobre datas, horários e locais;
+- Informações sobre gratuidade e acessibilidade;
 - Favoritos e avisos sobre oportunidades.
 
 ## Processo de desenvolvimento
@@ -48,18 +51,22 @@ As principais atividades realizadas foram:
 
 A proposta considera diferentes perfis de usuários do Distrito Federal, incluindo:
 
-- Jovens e estudantes em busca de cursos e atividades.
-- Famílias interessadas em atividades culturais e educativas.
-- Pessoas idosas que procuram serviços e atividades em suas regiões.
-- Pessoas com deficiência que necessitam de informações sobre acessibilidade.
-- Pessoas interessadas em projetos sociais, esportes e iniciativas comunitárias.
+- Jovens e estudantes em busca de cursos e atividades;
+- Famílias interessadas em atividades culturais e educativas;
+- Pessoas idosas que procuram serviços e atividades em suas regiões;
+- Pessoas com deficiência que necessitam de informações sobre acessibilidade;
+- Pessoas interessadas em projetos sociais, esportes e iniciativas comunitárias;
 - Instituições e organizações que desejam divulgar suas oportunidades.
 
 ## Prototipação
 
 O projeto conta com um protótipo navegável que apresenta a proposta de navegação e as principais telas planejadas para a plataforma.
 
-**Acesse o protótipo:** [INSERIR LINK DO PROTÓTIPO]
+<p align="center">
+  <a href="https://www.figma.com/design/h9pK74niuXILUlAMghSDG8/Aflue?node-id=1-54&t=RNPf8FtnFoDlTrt3-1">
+    <strong>Visualizar protótipo no Figma ↗</strong>
+  </a>
+</p>
 
 ## Objetivo do projeto
 
@@ -67,8 +74,10 @@ Contribuir para a democratização do acesso à informação, aproximando a popu
 
 ## Status do projeto
 
-Projeto acadêmico — etapa de pesquisa, concepção da solução e prototipação.
+**Projeto acadêmico** — etapa de pesquisa, concepção da solução e prototipação.
 
 ---
 
-\<p align="center">   \*\*Afluê — Oportunidades mais próximas de você.\*\* \</p>
+<p align="center">
+  <strong>Afluê — Oportunidades mais próximas de você.</strong>
+</p>
